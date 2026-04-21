@@ -1,0 +1,98 @@
+# Semi-Intel Dashboard — Deployment Guide
+# Demo day: May 6, 2026
+
+## Option A — Vercel (recommended · free · shareable URL · 5 minutes)
+
+1. Go to https://github.com and create a free account if you don't have one
+
+2. Create a new repository called "semi-dashboard"
+   - Click the "+" icon → New repository
+   - Name: semi-dashboard
+   - Make it PUBLIC
+   - Click Create repository
+
+3. Unzip semi-dashboard-source.zip on your computer
+   Open terminal and run:
+
+   cd semi-dashboard
+   git init
+   git add .
+   git commit -m "Semi-Intel dashboard"
+   git branch -M main
+   git remote add origin https://github.com/YOUR_USERNAME/semi-dashboard.git
+   git push -u origin main
+
+4. Go to https://vercel.com
+   - Sign up / log in with GitHub
+   - Click "New Project"
+   - Import your semi-dashboard repo
+   - Leave all settings as default
+   - Click Deploy
+
+5. In ~60 seconds you get a URL like:
+   https://semi-dashboard-xyz.vercel.app
+
+   That is your live dashboard. Share this link anywhere.
+
+---
+
+## Option B — Run locally (no internet needed · 2 minutes)
+
+Requirements: Node.js installed (download from https://nodejs.org)
+
+1. Unzip semi-dashboard-source.zip
+2. Open terminal in that folder
+3. Run:
+
+   npm install
+   npm start
+
+4. Browser opens automatically at http://localhost:3000
+
+---
+
+## Option C — Static file (simplest · no Node needed)
+
+1. Unzip semi-dashboard-deploy.zip
+2. Open the build/ folder
+3. Double-click index.html — opens in browser immediately
+
+   OR serve it with Python (already installed on most computers):
+   cd semi-dashboard/build
+   python3 -m http.server 8080
+   Then open: http://localhost:8080
+
+---
+
+## For demo day (May 6)
+
+Best setup:
+- Deploy to Vercel TONIGHT (Option A)
+- Open the URL on your laptop before the presentation
+- Keep the tab open — no login, no loading
+- URL to share with prof/panel: https://semi-dashboard-xyz.vercel.app
+
+Backup:
+- Have the build/ folder on a USB drive
+- If internet fails: python3 -m http.server 8080 from the build folder
+
+---
+
+## Quick demo script (3 minutes)
+
+1. "This is my semiconductor intelligence platform — let me show you the TSMC Q1 2026 tab"
+   → Show actual earnings data, record 66.2% gross margin
+
+2. "Here's the Global Fabs tab — every major fab, capacity, and node"
+   → Show TSMC Arizona, Samsung Taylor TX, new Tainan 3nm fab
+
+3. "This is the ISSCC 2026 tab — latest research from April 15, 2026"
+   → Show Samsung HBM4 signal, dual-buyer framework
+
+4. "Every event gives me two signals — one for a stock investor, one for a procurement manager"
+   → Show weekly signals tab
+
+5. "The dashboard is the excuse to talk about the vision..."
+   → Explain the full supply chain intelligence concept
+
+Total: under 5 minutes. Let the tool speak.
